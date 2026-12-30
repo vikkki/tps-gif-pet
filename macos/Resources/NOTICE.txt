@@ -1,0 +1,15 @@
+Codex TPS Pet for macOS
+
+The playback curves are adapted from src/speed_core.js in
+https://github.com/KurekouYuki/tps-gif-pet by KurekouYuki.
+The app bundles the upstream MIT license as LICENSE-upstream.txt.
+
+The build uses the upstream assets/default.gif (renamed to gemini.gif)
+and assets/skins/{gpt,glm,deepseek,all4}.gif without modification.
+The upstream project designates its default GIF for personal learning
+and entertainment only. See the upstream README for asset credits.
+
+This fork adds toontail.gif and tuxedo.gif, based on the cat owner's
+supplied images. The app icon uses the first frame of toontail.gif.
+Artwork rights remain with their respective owners. No additional
+artwork license is implied by the software license.

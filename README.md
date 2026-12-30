@@ -1,3 +1,40 @@
+# Codex TPS Pet for macOS
+
+I turned my cat into a speedometer for Codex. The faster Codex writes code, the faster his tail spins. The rest of him stays put.
+
+![A tuxedo cat sits beside a Codex chat. Its tail speeds up as the counter climbs from 7 to 70 tokens per second, then slows down again.](docs/codex-tps-pet.gif)
+
+*Simulated chat and token rates. The animation uses the app’s playback code and the **Loaf · Cartoon Tail** skin.*
+
+## Try it on your Mac
+
+You’ll need macOS 14 or later, the Codex desktop app and Xcode Command Line Tools.
+
+```bash
+git clone https://github.com/vikkki/tps-gif-pet.git
+cd tps-gif-pet/macos
+bash build.sh
+open "Codex TPS Pet.app"
+```
+
+Bring Codex to the front. Click the paw in the menu bar and choose **Preview Speed (8s)** to see the tail spin without starting a task.
+
+- Right-click the cat to pick one of seven skins or load your own GIF.
+- Drag the cat next to the message box. Turn on **Spin Entire Pet** if you want the whole loaf to rotate.
+- Change the speed curve, size and idle behavior in **Settings**.
+
+The app runs locally and leaves Codex untouched. It estimates output tokens per second from local Codex session logs. Batched events can delay the reading, and concurrent tasks can mix signals.
+
+[Setup, privacy and tests](macos/README.md) · [Artwork credits](macos/Resources/NOTICE.txt) · [MIT license](LICENSE)
+
+## Credits
+
+This is a fork of [KurekouYuki/tps-gif-pet](https://github.com/KurekouYuki/tps-gif-pet). Thanks to KurekouYuki for the original Antigravity plugin, playback curves and five built-in skins. This fork adds a native Swift menu bar app for Codex and two cat GIFs. The original default GIF is for personal learning and entertainment only.
+
+<details>
+<summary>Original Antigravity plugin instructions (Chinese)</summary>
+
+
 # TPS 变速 GIF 挂件 (`tps-gif-pet`)
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-purple.svg)](LICENSE)
@@ -93,3 +130,5 @@ tps-gif-pet/
 ## License
 
 [MIT](LICENSE)
+
+</details>
